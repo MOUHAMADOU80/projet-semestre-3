@@ -1,0 +1,6 @@
+algorithme;Ensemble de regles operatoires dont l'application permet de resoudre un probleme
+pointeur;Variable contenant l'adresse memoire d'une autre variable
+compilation;Processus de traduction d'un code source en language machine
+structure;Type de donnees compose regroupant plusieurs variables
+recursivite;Methode de programation ou une fonction s'appelle elle meme
+allocation;Attribution dynamique d'espace mémoire pendant l'execution
